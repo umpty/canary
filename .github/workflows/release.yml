@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   repo:
-    uses: umpty/.github/.github/workflows/repo.yml@main
+    uses: umpty/.github/.github/workflows/repo.yml@review
     with:
       release: true
   check:
