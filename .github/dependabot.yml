@@ -34,3 +34,9 @@ updates:
         patterns: ["*"]
     ignore:
       - dependency-name: "umpty/*"
+  - package-ecosystem: docker
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
