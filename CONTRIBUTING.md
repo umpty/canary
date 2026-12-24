@@ -13,3 +13,7 @@ runs the lint, tests and audit of CI. `make fmt` formats. A change is ready when
 - Rust through [rustup](https://rustup.rs); the toolchain is pinned in `rust-toolchain.toml`
 - make
 - `make setup` installs the remaining tools
+
+## Own files
+
+- `.github/dependabot.yml` also updates the base image of the container.

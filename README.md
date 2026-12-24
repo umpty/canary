@@ -4,8 +4,6 @@
 
 Reports its version and system, to prove that umpty programs install and update.
 
-Not released yet.
-
 ## Install and update
 
 Linux and macOS:
@@ -22,11 +20,20 @@ Windows:
 
 Run the same command again to update. With Homebrew: `brew install umpty/tap/canary` and `brew upgrade`.
 
+As a container:
+
+```sh
+docker run --rm --pull always ghcr.io/umpty/canary
+```
+
 ## Usage
 
 ```sh
 canary
+canary --version
 ```
+
+The first prints the version and the system, as in `canary 0.1.0 linux x86_64`.
 
 ## Development
 
